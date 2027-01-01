@@ -354,6 +354,7 @@ This section provides a categorized list of resources to aid your lineage explor
     * [Gramps](https://gramps-project.org/) (Free & Open Source)
     * [Legacy Family Tree](https://legacyfamilytree.com/) (Freemium)
     * [RootsMagic](https://rootsmagic.com/) (Paid)
+    * [Lineara](https://powerdigix.com/lineara/) (Windows desktop; local-first, GEDCOM import/export; proprietary, free for personal and other non-commercial use)
 * **Mobile Apps:**
     * (List popular genealogy apps for iOS and Android)
 * **DNA Testing Services:**
